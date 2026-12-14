@@ -1,0 +1,3 @@
+# CODEOWNERS тела «dogovor» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
