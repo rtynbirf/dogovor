@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "dogovor",
@@ -402,6 +402,12 @@
   {
    "name": "door-zero",
    "desc": "Door Zero: дверь без контента. PID 0 системы: удаление ломает boot. GET -> 204, POST/PUT -> 403 Void.",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "github-doctrine",
+   "desc": "КНИГА ДОКТРИНЫ",
    "lang": "Python",
    "cluster": ""
   },
